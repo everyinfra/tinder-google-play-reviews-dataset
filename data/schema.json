@@ -1,0 +1,82 @@
+{
+  "repo": "tinder-google-play-reviews-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "tinder_google_play_reviews.parquet",
+      "rows": 681847,
+      "bytes": 40639221,
+      "columns": [
+        {
+          "column": "reviewId",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "userName",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "userImage",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "content",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "score",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "thumbsUpCount",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "reviewCreatedVersion",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "at",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "replyContent",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "repliedAt",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "appVersion",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column11",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column12",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column13",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column14",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column15",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column16",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
